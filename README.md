@@ -11,6 +11,7 @@ Now I'm building for a world where **AI agents are on the line too**: agents spe
 #### 🔨 Working on now
 
 - **[first-day](https://github.com/sushant-kadadi/first-day)**: an AI agent that onboards to a repo like a new hire on day one, then reports everything that got in its way. It also measures DORA, SPACE, and DX Core 4, and exports to OpenTelemetry, Splunk, or webhooks.
+- **[pqc-inventory](https://github.com/sushant-kadadi/pqc-inventory)**: find quantum-vulnerable cryptography in code, keys, configs and dependencies; generates a CycloneDX CBOM and gates new risks in CI. Built in response to NSA's Dec 2026 call to move to post-quantum cryptography now.
 - Exploring onboarding for **robotics (ROS 2)** and **edge (Raspberry Pi / ARM64)** projects
 - Advising teams on bringing **AI coding agents into the SDLC**: connecting them to internal tools and knowledge (MCP), with the right guardrails
 
